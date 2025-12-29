@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile | SocialApp</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<div class="profile-wrapper">
+
+    <!-- HEADER -->
+    <div class="profile-header">
+
+        <!-- PROFILE PIC -->
+        <label class="pic-wrapper">
+            <img id="profilePic" class="profile-pic">
+            <span class="edit-text">Change</span>
+            <input type="file" id="profilePicInput" accept="image/*" hidden>
+        </label>
+
+        <!-- USER INFO -->
+        <div class="user-info">
+            <h2 id="profileName"></h2>
+            <p class="bio">Welcome to my profile 👋</p>
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-card">
+        <div>
+            <h3 id="postCount">0</h3>
+            <span>Posts</span>
+        </div>
+    </div>
+
+    <!-- ACTION -->
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+</html>

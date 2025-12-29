@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feed | SocialApp</title>
+    <link rel="stylesheet" href="css/feed.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>SocialApp</h2>
+    <div>
+        <button onclick="toggleTheme()">🌙</button>
+        <a href="profile.html">Profile</a>
+    </div>
+</div>
+
+<!-- FEED -->
+<div class="feed-container">
+
+    <!-- CREATE POST -->
+    <div class="create-post">
+        <textarea id="postText" placeholder="What's on your mind?"></textarea>
+
+        <div class="post-actions">
+            <input type="file" id="imageInput" accept="image/*" multiple>
+            <button onclick="addPost()">Post</button>
+        </div>
+    </div>
+
+    <!-- 🔄 LOADER -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+        <p>Loading feed...</p>
+    </div>
+
+    <!-- 🧱 SKELETON POSTS -->
+    <div id="skeletons">
+        <div class="skeleton-post"></div>
+        <div class="skeleton-post"></div>
+        <div class="skeleton-post"></div>
+    </div>
+
+    <!-- POSTS -->
+    <div id="posts" style="display:none;"></div>
+
+    <!-- 📸 STORY MODAL -->
+<div id="storyModal" class="story-modal">
+    <span class="close" onclick="closeStory()">✖</span>
+
+    <img id="storyImg" class="story-media">
+    <video id="storyVideo" class="story-media" controls></video>
+
+    <div class="story-username" id="storyUser"></div>
+</div>
+
+<!-- ADD STORY -->
+<input type="file" id="addStoryInput" accept="image/*,video/*" hidden>
+
+
+</div>
+
+<script src="js/feed.js"></script>
+</body>
+</html>

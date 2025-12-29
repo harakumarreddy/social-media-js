@@ -1,0 +1,222 @@
+@import url("common.css");
+
+:root {
+    --bg: #fafafa;
+    --card: white;
+    --text: #000;
+}
+
+.dark {
+    --bg: #121212;
+    --card: #1e1e1e;
+    --text: #fff;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--card);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* FEED */
+.feed-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+/* CREATE POST */
+.create-post {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* POST */
+.post {
+    background: var(--card);
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.post img {
+    width: 100%;
+}
+
+.post-content {
+    padding: 10px;
+}
+
+.like-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.liked {
+    color: red;
+}
+
+/* COMMENTS */
+.comment-box {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.comment-box input {
+    flex: 1;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .feed-container {
+        width: 100%;
+    }
+}
+@import url("common.css");
+
+/* BACKGROUND */
+body {
+    background: var(--bg, #fafafa);
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* FEED */
+.feed-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+/* CREATE POST */
+.create-post {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* 🔄 LOADER */
+.loader {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.spinner {
+    width: 45px;
+    height: 45px;
+    border: 4px solid #ddd;
+    border-top: 4px solid #1877f2;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* 🧱 SKELETON POSTS */
+.skeleton-post {
+    height: 220px;
+    background: linear-gradient(
+        90deg,
+        #eee 25%,
+        #ddd 37%,
+        #eee 63%
+    );
+    background-size: 400% 100%;
+    animation: shimmer 1.4s ease infinite;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+@keyframes shimmer {
+    0% { background-position: 100% 0; }
+    100% { background-position: -100% 0; }
+}
+
+/* POST */
+.post {
+    background: white;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* SEEN / UNSEEN RING */
+.story img {
+    border: 3px solid #1877f2;
+}
+
+.story.seen img {
+    border-color: gray;
+}
+
+/* STORY MODAL */
+.story-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.story-media {
+    max-width: 90%;
+    max-height: 80%;
+    display: none;
+}
+
+.story-username {
+    color: white;
+    margin-top: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
